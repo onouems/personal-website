@@ -1,0 +1,29 @@
+---
+layout: onoue-blog
+---
+
+<article class="blog-article">
+  <header class="page-intro blog-post-header">
+    <p class="blog-back">
+      <a href="{{ '/blog.html' | relative_url }}">← All posts</a>
+    </p>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="blog-date">
+      <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time>
+      · {{ page.author | default: 'Masafusa Onoue' | escape }}
+    </p>
+  </header>
+
+  <div class="blog-prose">
+    {{ content }}
+  </div>
+
+  <nav class="blog-post-nav" aria-label="Other posts">
+    {% if page.previous %}
+      <a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title | escape }}</a>
+    {% endif %}
+    {% if page.next %}
+      <a href="{{ page.next.url | relative_url }}">{{ page.next.title | escape }} →</a>
+    {% endif %}
+  </nav>
+</article>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' | escape }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title | escape }} | Masafusa Onoue</title>
+    <meta name="description" content="{{ page.summary | default: 'Research updates and academic news by Masafusa Onoue.' | escape }}">
+    <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/blog.css' | relative_url }}">
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="{{ '/index.html' | relative_url }}">Masafusa Onoue</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="{{ '/index.html' | relative_url }}">Home</a>
+          <a href="{{ '/research.html' | relative_url }}">Research</a>
+          <a href="{{ '/cv.html' | relative_url }}">CV</a>
+          <a href="{{ '/publication.html' | relative_url }}">Publications</a>
+          <a href="{{ '/blog.html' | relative_url }}" aria-current="page">Blog</a>
+          <a href="{{ '/links.html' | relative_url }}">Links</a>
+          <a href="{{ '/ja.html' | relative_url }}">日本語</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      {{ content }}
+    </main>
+
+    <footer class="wrap footer">
+      <span>© Masafusa Onoue</span>
+      <span>
+        <a href="mailto:masafusa.onoue@aoni.waseda.jp">Email</a> ·
+        <a href="https://orcid.org/0000-0003-2984-6803">ORCID</a> ·
+        <a href="https://researchmap.jp/masafusa.onoue">researchmap</a>
+      </span>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+# GitHub Pages project site. Change baseurl to "" when using the custom domain.
+title: "Masafusa Onoue"
+url: "https://onouems.github.io"
+baseurl: "/personal-website"
+timezone: Asia/Tokyo
+markdown: kramdown
+# Does not set a default layout for the existing static HTML pages.
+exclude:
+  - BLOG_SETUP.md
+  - install_blog.py
+  - templates
+  - Gemfile
+  - Gemfile.lock
+  - vendor

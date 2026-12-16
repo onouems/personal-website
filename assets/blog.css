@@ -1,0 +1,104 @@
+/* Blog-specific styling; the existing site's style.css is unchanged. */
+.blog-feed {
+  max-width: 880px;
+  margin: 0 auto 3rem;
+}
+.blog-entry {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 30px;
+  align-items: start;
+  padding: 30px 0;
+  border-bottom: 1px solid var(--line, #d8dfdf);
+}
+.blog-entry-text {
+  grid-template-columns: minmax(0, 1fr);
+}
+.blog-thumb {
+  display: block;
+  border-radius: 3px;
+  background: #e2e8e6;
+  overflow: hidden;
+}
+.blog-thumb img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+}
+.blog-entry-body {
+  min-width: 0;
+}
+.blog-entry h2 {
+  font-size: 28px;
+  margin: 4px 0 12px;
+}
+.blog-entry h2 a {
+  color: var(--navy, #102b43);
+  text-decoration: none;
+}
+.blog-entry h2 a:hover {
+  text-decoration: underline;
+}
+.blog-entry p {
+  margin: 0 0 10px;
+}
+.blog-date {
+  color: var(--muted, #586a79);
+  font-size: 14px;
+}
+.blog-read {
+  font-size: 14px;
+  font-weight: 600;
+}
+.blog-article {
+  max-width: 880px;
+  margin: 0 auto;
+}
+.blog-post-header h1 {
+  font-size: clamp(36px, 5vw, 52px);
+  overflow-wrap: anywhere;
+}
+.blog-post-header .blog-back,
+.blog-post-header .blog-date {
+  font-size: 14px;
+  margin: 0 0 12px;
+}
+.blog-prose {
+  padding: 34px 0;
+  max-width: 740px;
+  font-size: 17px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.blog-prose img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 24px auto;
+  border-radius: 3px;
+}
+.blog-prose p {
+  margin: 0 0 18px;
+}
+.blog-post-nav {
+  border-top: 1px solid var(--line, #d8dfdf);
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 22px 0 40px;
+  flex-wrap: wrap;
+}
+@media (max-width: 760px) {
+  .blog-entry {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding: 24px 0;
+  }
+  .blog-thumb {
+    max-width: 420px;
+  }
+  .blog-entry h2 {
+    font-size: 25px;
+  }
+}
